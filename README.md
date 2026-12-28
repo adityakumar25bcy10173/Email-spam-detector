@@ -135,3 +135,37 @@ The vectorizer used for inference must be the same fitted artifact used during t
 ## License
 
 No license file was identified during this README refresh. Check dataset and model artifact terms before redistribution.
+
+## 🤝 Contributing & Pull Requests
+
+Contributions are welcome! You can help improve this project through bug fixes, documentation updates, tests, or focused enhancements.
+
+### Submit a pull request
+
+1. **Check first:** Read the project instructions and existing issues. For a significant change, open an issue or discussion before starting so the approach can be aligned.
+2. **Fork** this repository using GitHub's Fork button.
+3. **Clone your fork** and create a descriptive branch:
+   ```bash
+   git clone https://github.com/<your-username>/<repository-name>.git
+   cd <repository-name>
+   git switch -c <type>/<short-description>
+   ```
+4. **Make a focused change.** Follow the existing code style and keep unrelated changes out of the PR. Do not commit secrets, credentials, generated files, or private data.
+5. **Validate it:** Run the tests, checks, or documented example relevant to your change. If this project has no automated tests, explain what you manually verified.
+6. **Commit and push** your branch:
+   ```bash
+   git add <changed-files>
+   git commit -m "<type>: <short description>"
+   git push -u origin <type>/<short-description>
+   ```
+7. **Open a Pull Request** from your fork's branch into this repository's default branch. Describe the problem, solution, testing performed, and any relevant screenshots or logs. Link related issues and mention breaking changes or limitations.
+
+### Pull request checklist
+
+- [ ] The change has a clear, focused purpose.
+- [ ] Relevant tests or checks have been run, and the results are reported.
+- [ ] Documentation is updated when behavior or setup changes.
+- [ ] No secrets, personal data, or unrelated files are included.
+- [ ] The PR description explains what changed and why.
+
+Please be respectful in discussions and allow maintainers time to review. A pull request may receive feedback or require revisions before it can be merged.
